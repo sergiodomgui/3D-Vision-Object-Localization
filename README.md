@@ -1,8 +1,5 @@
 # 3D-Vision-Object-Localization
 
-
-Este proyecto ha sido desarrollado para la asignatura de **Visión por Computador en la Industria** del **Máster Universitario en Automática e Informática Industrial** (UPV).
-
 ## Descripción del Proyecto
 El objetivo es localizar el centroide de objetos (prismas y cilindros) en una escena tridimensional utilizando dos metodologías principales:
 
